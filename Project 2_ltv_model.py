@@ -1,0 +1,1 @@
+# ltv_model.py\n# Steps to reproduce the LTV model training\nimport pandas as pd\n# Load 'customer_features.csv' and follow the notebook 'ltv_model.ipynb' for full steps.

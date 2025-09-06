@@ -1,0 +1,3 @@
+model_used: xgboost
+MAE: 41.71761493377686
+RMSE: 51.6085558361002
